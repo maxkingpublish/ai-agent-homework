@@ -1,0 +1,9 @@
+assignment-1/
+├── .env                  # (需手動建立並填入金鑰，不進 git)
+├── .env.example          # 金鑰範例檔
+├── package.json          # 專案設定與套件依賴
+├── config.js             # 環境變數載入設定
+├── db/
+│   └── messages.js       # lowdb 記憶體與對話記錄管理
+├── main.js               # 主程式 (聊天迴圈與 System Prompt)
+└── README.md             # 作業說明與對話紀錄展示
