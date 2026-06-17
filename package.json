@@ -1,0 +1,15 @@
+{
+  "name": "assignment-4-youbike-time",
+  "version": "1.0.0",
+  "description": "YouBike 與時間雙工具助手",
+  "main": "main.js",
+  "type": "module",
+  "scripts": {
+    "start": "node main.js"
+  },
+  "dependencies": {
+    "@inquirer/prompts": "^5.0.0",
+    "dotenv": "^16.4.5",
+    "openai": "^4.0.0"
+  }
+}
