@@ -1,0 +1,17 @@
+{
+  "name": "assignment-3-mini-kb",
+  "version": "1.0.0",
+  "description": "台灣風景名勝迷你知識庫",
+  "main": "main.js",
+  "type": "module",
+  "scripts": {
+    "init-db": "node scripts/init-db.js",
+    "start": "node main.js"
+  },
+  "dependencies": {
+    "@inquirer/prompts": "^5.0.0",
+    "@qdrant/js-client-rest": "^1.11.0",
+    "dotenv": "^16.4.5",
+    "openai": "^4.0.0"
+  }
+}
